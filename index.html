@@ -342,12 +342,12 @@
           </div>
 
           <div class="filters" role="group" aria-label="Filter services">
-            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All 11 services</button>
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All 14 services</button>
             <button type="button" class="filter-btn" data-filter="store" aria-pressed="false">Online stores</button>
             <button type="button" class="filter-btn" data-filter="local" aria-pressed="false">Local businesses</button>
             <button type="button" class="filter-btn" data-filter="maker" aria-pressed="false">Makers &amp; wholesale</button>
           </div>
-          <p class="filter-note" id="filter-note" aria-live="polite">Showing all 11 services.</p>
+          <p class="filter-note" id="filter-note" aria-live="polite">Showing all 14 services.</p>
 
           <div class="services" id="services-list">
             <article class="service" data-tags="store">
@@ -485,6 +485,50 @@
               </div>
               <div class="price">
                 <span class="amount">$59</span> <span class="per">/month</span>
+                <span class="note">Cancel anytime.</span>
+                <span class="cad">CAD · Monthly</span>
+              </div>
+            </article>
+
+            <div class="monthly-divider">
+              <strong>For realtors</strong>
+              <span>Back-office packages for real estate agents — billed monthly, cancel anytime. Add-ons: extra listing descriptions $40 each, extra newsletters $75 each, one-off social pack of 10 posts $120.</span>
+            </div>
+
+            <article class="service" data-tags="local" data-monthly="true">
+              <div>
+                <h3>Realtor Back-Office — Starter <span class="monthly-tag">Monthly</span></h3>
+                <p class="desc">Every Google review answered for you within one business day, review requests sent after each closing, and eight social posts a month written and scheduled. Nothing posts without your approval.</p>
+                <p class="meta"><span><span class="turn-label">Ongoing</span> Reviews answered within one business day</span><a class="enquire" href="mailto:james@fixnorth.ca?subject=Realtor%20Back-Office%20Starter%20%E2%80%94%20%24249%2Fmonth">Enquire about this service →</a></p>
+              </div>
+              <div class="price">
+                <span class="amount">$249</span> <span class="per">/month</span>
+                <span class="note">Cancel anytime.</span>
+                <span class="cad">CAD · Monthly</span>
+              </div>
+            </article>
+
+            <article class="service" data-tags="local" data-monthly="true">
+              <div>
+                <h3>Realtor Back-Office — Standard <span class="monthly-tag">Monthly</span></h3>
+                <p class="desc">Everything in Starter, plus up to four listing descriptions a month with 24-hour turnaround, twelve social posts a month, and a monthly email newsletter draft.</p>
+                <p class="meta"><span><span class="turn-label">Ongoing</span> Listing descriptions in 24 hours</span><a class="enquire" href="mailto:james@fixnorth.ca?subject=Realtor%20Back-Office%20Standard%20%E2%80%94%20%24349%2Fmonth">Enquire about this service →</a></p>
+              </div>
+              <div class="price">
+                <span class="amount">$349</span> <span class="per">/month</span>
+                <span class="note">Cancel anytime.</span>
+                <span class="cad">CAD · Monthly</span>
+              </div>
+            </article>
+
+            <article class="service" data-tags="local" data-monthly="true">
+              <div>
+                <h3>Realtor Back-Office — Premium <span class="monthly-tag">Monthly</span></h3>
+                <p class="desc">Everything in Standard, plus up to eight listing descriptions a month, two past-client follow-up campaigns a month, and a monthly 15-minute planning call. Back-office support only — no licensed real estate activity; you approve everything before it posts, and you upload your listings to MLS yourself.</p>
+                <p class="meta"><span><span class="turn-label">Ongoing</span> Listing descriptions in 24 hours</span><a class="enquire" href="mailto:james@fixnorth.ca?subject=Realtor%20Back-Office%20Premium%20%E2%80%94%20%24499%2Fmonth">Enquire about this service →</a></p>
+              </div>
+              <div class="price">
+                <span class="amount">$499</span> <span class="per">/month</span>
                 <span class="note">Cancel anytime.</span>
                 <span class="cad">CAD · Monthly</span>
               </div>
@@ -632,7 +676,7 @@
         var note = document.getElementById('filter-note');
         var divider = document.getElementById('monthly-divider');
         var labels = {
-          all: 'Showing all 11 services.',
+          all: 'Showing all 14 services.',
           store: 'Showing services for online stores.',
           local: 'Showing services for local businesses.',
           maker: 'Showing services for makers and wholesale sellers.'
