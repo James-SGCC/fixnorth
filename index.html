@@ -343,12 +343,12 @@
           </div>
 
           <div class="filters" role="group" aria-label="Filter services">
-            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All 11 services</button>
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All 12 services</button>
             <button type="button" class="filter-btn" data-filter="store" aria-pressed="false">Online stores</button>
             <button type="button" class="filter-btn" data-filter="local" aria-pressed="false">Local businesses</button>
             <button type="button" class="filter-btn" data-filter="maker" aria-pressed="false">Makers &amp; wholesale</button>
           </div>
-          <p class="filter-note" id="filter-note" aria-live="polite">Showing all 11 services.</p>
+          <p class="filter-note" id="filter-note" aria-live="polite">Showing all 12 services.</p>
 
           <div class="services" id="services-list">
             <article class="service" data-tags="store">
@@ -486,6 +486,19 @@
               </div>
               <div class="price">
                 <span class="amount">$59</span> <span class="per">/month</span>
+                <span class="note">Cancel anytime.</span>
+                <span class="cad">CAD · Monthly</span>
+              </div>
+            </article>
+
+            <article class="service" data-tags="store local" data-monthly="true">
+              <div>
+                <h3>Short-Form Video Editing <span class="monthly-tag">Monthly</span></h3>
+                <p class="desc">You send the phone footage, you get eight edited short videos a month — cuts, captions, music, and hooks — ready to post on TikTok, Reels, and Shorts. You film it; the editing is handled.</p>
+                <p class="meta"><span><span class="turn-label">Ongoing</span> 8 shorts per month</span><a class="enquire" href="mailto:james@fixnorth.ca?subject=Short-Form%20Video%20Editing%20%E2%80%94%20%24299%2Fmonth">Enquire about this service →</a></p>
+              </div>
+              <div class="price">
+                <span class="amount">$299</span> <span class="per">/month</span>
                 <span class="note">Cancel anytime.</span>
                 <span class="cad">CAD · Monthly</span>
               </div>
@@ -682,7 +695,7 @@
         var note = document.getElementById('filter-note');
         var divider = document.getElementById('monthly-divider');
         var labels = {
-          all: 'Showing all 11 services.',
+          all: 'Showing all 12 services.',
           store: 'Showing services for online stores.',
           local: 'Showing services for local businesses.',
           maker: 'Showing services for makers and wholesale sellers.'
